@@ -1,1 +1,1 @@
-"""Day 1 DSA practice."""
+day1.py
